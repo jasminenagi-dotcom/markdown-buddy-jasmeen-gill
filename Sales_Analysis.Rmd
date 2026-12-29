@@ -1,0 +1,62 @@
+---
+title: "Retail Sales Data Import: Script Documentation"
+author: "Jasmeen Gill"
+output:
+  html_document:
+    toc: true
+---
+
+**AI Assistance Declaration:** I used ChatGPT (GPT-6.2, December 18 and 29, 2026) for Markdown drafting, formatting, refinement and an illustrative R import example. Prompts used: "complete this assignment for me", "can u finish the whole thing urself", "can you finish this assisgnment", and "its been one hour we are working on this. can we make minimum steps to finish this". See [AI_Appendix.md](AI_Appendix.md) for the prompt and response record. On December 29, I personally created, saved and ran the example-based R script in Posit Cloud and knitted both versions of the R Markdown document. Screenshots show successful execution and rendering. ChatGPT cross-checked the console preview with the synthetic CSV; I must confirm the source comparison and rendered GitHub README before submitting. No numerical calculations were needed for this data-import project. I am responsible for the accuracy and originality of my work.
+
+# Purpose
+
+This document explains a short base R script that imports a fictional retail transactions file and display a preview of its records. It focuses on reproducible documentation, not statistical analysis.
+
+# Inputs
+
+The input is the included `sales.csv` file. It contains synthetic data and no personal or customer information.
+
+| Column | Format | Meaning |
+| --- | --- | --- |
+| `date` | YYYY-MM-DD text | Transaction date |
+| `category` | Text | Product category |
+| `quantity` | Whole number | Units sold |
+| `unit_price` | Numeric CAD | Price per unit |
+
+# Processing workflow
+
+## Import the dataset
+
+The example imports the CSV into an R data frame named `sales`. The preview displays the first records. This is an illustrative code chunk and does not calculate any metrics.
+
+```{r import-example, eval=FALSE}
+sales <- read.csv("sales.csv")
+head(sales)
+```
+
+## Inspect the result
+
+Check whether the displayed column names and records agree with the CSV. Confirm that the file was loaded from the correct project directory.
+
+# Outputs
+
+- A data frame in the R environment.
+- A console preview of the imported rows.
+- This formatted HTML documentation when knitted.
+
+# Reproducing and validating
+
+1. Keep the CSV and your own R script in the same project directory.
+2. Run the import script in RStudio or Posit Cloud.
+3. Open the CSV in Sheets and compare the displayed records with R's output.
+4. Knit this R Markdown document and inspect the headings, table and example code block.
+5. Record the outcomes in the verification file.
+
+# Limitations
+
+The data is fictional and the script is intended for inspection only. The date column is presented as text; there is no date conversion, revenue calculation or statistical analysis. The displayed code chunk is a non-executing formatting example. The separate script was saved and run in Posit Cloud on December 29, 2026; its console displayed all six records.
+
+# References
+
+- [GitHub Markdown syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
+- [R Markdown code chunks](https://rmarkdown.rstudio.com/lesson-3)
